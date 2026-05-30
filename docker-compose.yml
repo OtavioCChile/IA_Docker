@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  ocr-api:
+    build: .
+    container_name: ocr-api-service
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONDONTWRITEBYTECODE=1
+      - PYTHONUNBUFFERED=1
